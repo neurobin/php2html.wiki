@@ -1,0 +1,189 @@
+[[Category:About Arch]]
+[[Category:Lists]]
+[[de:Arch-Derivate]]
+[[es:Arch-based distributions]]
+[[fr:LiveCD]]
+[[ja:Arch ベースのディストリビューション]]
+[[pl:Arch-based distributions]]
+[[pt:Arch-based distributions]]
+[[zh-hans:Arch-based distributions]]
+{{Related articles start}}
+{{Related|Arch compared to other distributions}}
+{{Related|Archiso}}
+{{Related|TalkingArch}}
+{{Related|DeveloperWiki:TrademarkPolicy}}
+{{Related articles end}}
+{{Warning|Arch-based distributions are '''not''' supported by the Arch community or developers. See [[Code of conduct#Arch Linux distribution support ONLY]]}}
+{{Note|Please use the discussion page to suggest edits to this article: [[Talk:Arch-based distributions]].}}
+
+This page lists OS distributions which are derived from Arch Linux '''either in whole or in part''', to help enforce the [[DeveloperWiki:TrademarkPolicy|Arch Linux trademark policy]]. Although it intends to be as comprehensive as possible, it is not an exhaustive list. SourceForge project links are preferred to simplify maintenance.
+
+== Active ==
+
+Asterisk indicates the year of first public release based on Arch Linux.
+
+* [https://github.com/deadhead420/anarchy-linux Anarchy Linux] <sup>*2015, previously Arch Anywhere</sup>
+* [https://sourceforge.net/projects/archbang/ ArchBang] <sup>*2010</sup>
+* [https://sourceforge.net/projects/archex/ ArchEX] <sup>*2011</sup>
+* [https://archhurd.org/ Arch Hurd] <sup>*2010</sup>
+* [https://sourceforge.net/projects/archlabs-linux-minimo/ ArchLabs] <sup>*2017</sup>
+* [https://sourceforge.net/projects/archman-os/ Archman] <sup>*2017</sup>
+* [https://archlinux32.org/ Arch Linux 32] <sup>*2017</sup>
+* [https://archlinuxarm.org/ Arch Linux ARM] <sup>*2009, previously Arch Linux Mobile, PlugApps, PlugBox</sup>
+* [https://archstrike.org/ ArchStrike] <sup>*2014, previously ArchAssault</sup>
+* [https://sourceforge.net/projects/arch-xferience/ Arch XFerience] <sup>*2016</sup>
+* [https://sourceforge.net/projects/arcolinux/ ArcoLinux] <sup>*2017, previously ArchMerge</sup>
+* [https://sourceforge.net/projects/artix-linux/ Artix Linux] <sup>*2016, previously Arch-OpenRC</sup>
+* [https://blackarch.org/ BlackArch Linux] <sup>*2014, previously ArchTrack</sup>
+* [https://sourceforge.net/projects/bluestarlinux/ Bluestar Linux] <sup>*2013</sup>
+* [https://sourceforge.net/projects/chakra/ Chakra] <sup>*2008</sup>
+* [https://ctlos.github.io/ Ctlos Linux] <sup>*2017</sup>
+* [https://github.com/endeavouros-team/ISO/releases/ EndeavourOS] <sup>*2019</sup>
+* [https://www.hyperbola.info/ Hyperbola] <sup>*2017</sup>
+* [https://sourceforge.net/projects/kaosx/ KaOS] <sup>*2014</sup>
+* [http://linhes.org/ LinHES] <sup>*2009</sup>
+* [https://sourceforge.net/projects/manjarolinux/ Manjaro Linux] <sup>*2011</sup>
+* [https://sourceforge.net/projects/msys2/ MSYS2] <sup>*2013</sup>
+* [https://sourceforge.net/projects/netrunneros/ Netrunner Rolling] <sup>*2015</sup>
+* [https://sourceforge.net/projects/ninjaos/ Ninja OS] <sup>*2012</sup>
+* [https://web.obarun.org/ Obarun] <sup>*2016</sup>
+* [https://www.parabola.nu/ Parabola] <sup>*2011</sup>
+* [https://sourceforge.net/projects/puppyrusa/ PuppyRus-A] <sup>*2013</sup>
+* [https://sourceforge.net/projects/rasparch/ RaspArch] <sup>*2015</sup>
+* [https://sourceforge.net/projects/snallinux/ Snal Linux] <sup>*2019</sup>
+* [https://talkingarch.tk/ TalkingArch] <sup>*2008</sup>
+* [http://ubos.net/ UBOS] <sup>*2014</sup>
+
+== Inactive ==
+
+These distributions are no longer developed, but show some of the history surrounding Arch Linux and the greater FOSS community. Sections show the year of the latest release.
+
+=== 2019 ===
+
+* [https://sourceforge.net/projects/antergos/ Antergos] <sup>*2012, previously Cinnarch</sup>
+* [https://github.com/BlueLightOS/bluelight BlueLight]{{Dead link|2020|03|28|status=404}} <sup>*2018</sup>
+* [https://sourceforge.net/projects/bbqlinux/ BBQLinux] <sup>*2014</sup>
+* [https://sourceforge.net/projects/magpieos/ MagpieOS] <sup>*2017</sup>
+* [https://web.archive.org/web/20190125193812/https://swagarch.gitlab.io/ SwagArch] <sup>*2016</sup>
+
+=== 2018 ===
+
+* [https://sourceforge.net/projects/alfheim-linux/ Alfheim Linux] <sup>*2017</sup>
+* [https://sourceforge.net/projects/archphile/ Archphile] <sup>*2014</sup>
+* [https://sourceforge.net/projects/morpheusarch-lxqt/ MorpheusArch]<sup>*2015</sup>
+* [https://sourceforge.net/projects/telisc-os/ TeLiSc OS] <sup>*2017</sup>
+
+=== 2017 ===
+
+* [https://sourceforge.net/projects/alobearchlinuxoldboyeditionv1/ ALOBE]
+* [https://sourceforge.net/projects/archbox-linux/ ArchBox]
+* [https://github.com/alwsl/alwsl Arch Linux WSL Edition]
+* [https://sourceforge.net/projects/asemanos/ Aseman OS]
+* [https://sourceforge.net/projects/astian-os/ Astian OS]
+* [http://www.ap-linux.com/ Audiophile Linux] <sup>*2014</sup>
+* [https://sourceforge.net/projects/feliz/ Feliz]
+* [https://www.pacbsd.org/ PacBSD]{{Dead link|2020|03|28|status=SSL error}} <sup>*2013, previously ArchBSD</sup>
+* [http://nurunner.mkxt.net/index2.html Nurunner Linux]
+* [https://distrowatch.com/table.php?distribution=sonar Sonar] <sup>*2014</sup>
+
+=== 2016 ===
+
+* [https://sourceforge.net/projects/alphaos/ alphaOS]
+* [https://sourceforge.net/projects/apricityos/ Apricity OS]
+* [https://sourceforge.net/projects/arch-i3nemesis/ Arch i3Nemesis]
+* [https://sourceforge.net/projects/architect-linux Architect]
+* [https://sourceforge.net/projects/archodi/ archodi]
+* [https://github.com/arkOScloud arkOS]
+* [https://github.com/arquetype/pacman-source Arquetype CRT]
+* [http://easy.open.and.free.fr/didjix/ DidJiX]
+* [https://sourceforge.net/projects/miraclx-os/ Miraclx OS]{{Dead link|2020|03|28|status=404}}
+* [https://sourceforge.net/projects/niixarch/ niixarch]
+* [https://sourceforge.net/projects/architect-linux/ PacBang]
+* [https://velt.io Velt OS]{{Dead link|2020|12|19|status=SSL error}}
+
+=== 2015 ===
+
+* [https://sourceforge.net/projects/arber/ ArBer Linux]
+* [https://sourceforge.net/projects/bridgelinux/ Bridge Linux]
+* [https://sourceforge.net/projects/justbrowsing/ justbrowsing]
+* [https://kademar.org/productos/version-de-escritorio/ Kademar]
+* [https://sourceforge.net/projects/mooos/ mooOS]
+* [https://sourceforge.net/projects/poliarch/ PoliArch]
+* [https://sourceforge.net/projects/tuxhatlinux/ Tux Hat Linux]
+
+=== 2014 ===
+
+* [https://github.com/Arch-Linux-MIPS Arch Linux MIPS]
+* [https://sourceforge.net/projects/chaosdistro/ C.H.A.O.S.]
+* [https://sourceforge.net/projects/deltalinux-obs/ Delta]
+* [https://sourceforge.net/projects/devilzarch/ devilzarch]
+* [https://sourceforge.net/projects/instarch/ instarch]
+* [https://sourceforge.net/projects/mesklinux/ Mesk Linux]
+
+=== 2013 ===
+
+* [https://sourceforge.net/projects/arche17 ArchE17]
+* [https://sourceforge.net/projects/luciferslinux/ Lucifer's Linux]
+
+=== 2012 ===
+
+* [https://web.archive.org/web/20120614085009/http://archlinuxppc.org/ Arch Linux PPC]
+* [https://web.archive.org/web/20140118130037/http://www.archserver.org/ ArchServer]
+* [https://web.archive.org/web/20120608055552/http://cdn.freesco.pl CDN Linux]
+* [https://web.archive.org/web/20141201064031/http://sourceforge.net/projects/connochaetos/ ConnochaetOS]
+* [https://sourceforge.net/projects/kahelos/ Kahel OS]
+* [https://web.archive.org/web/20120314025441/http://www.tommed.co.uk/ldr/ LDR]
+* [https://sourceforge.net/projects/nosonja/ Nosonja]
+* [https://sourceforge.net/projects/sados/ SadOS]
+* [https://sourceforge.net/projects/sfpenguin/ San Francisco Linux]
+
+=== 2011 ===
+
+* [https://code.google.com/archive/p/archlive/ Archlive]
+* [https://web.archive.org/web/20151001195223/http://ctkarch.org/ CTKArch]
+* [http://live.linux-gamers.net/ LinuX-gamers]
+
+=== 2010 ===
+
+* [https://sourceforge.net/projects/ameosdist/ AmeOS]
+* [https://sourceforge.net/projects/archone/ ArchOne]
+* [http://www.archpwn.org/ ArchPwn]{{Dead link|2020|02|28}}
+* [https://sourceforge.net/projects/elegance-linux/ Elegance]
+* [https://sourceforge.net/projects/uknow4kids/ UKnow4Kids]
+* [https://bbs.archlinux.org/viewtopic.php?pid=717249 Uzume Linux]
+
+=== 2009 ===
+
+* [https://code.google.com/archive/p/archlinux-i586/ archlive-i586]
+* [https://web.archive.org/web/20110202101442/http://blag.chaox.net/ Chaox]
+* [https://web.archive.org/web/20151212131030/http://www.enlisy.net/en/ Enlisy]
+* [https://web.archive.org/web/20090901203844/http://fireflylinux.com/ Firefly Linux]
+* [https://web.archive.org/web/20091227101903/http://en.maryanlinux.com/ Maryan Linux 2]
+
+=== 2008 ===
+
+* [https://web.archive.org/web/20081224231003/http://rusher.webhop.org/wordpress/?page_id=143 Arch Linux Modified]
+* [https://web.archive.org/web/20100918204659/http://www.faunos.com/ FaunOS]
+* [http://distrowatch.com/table.php?distribution=shift Shift Linux] <sup>*2006</sup>
+* [https://web.archive.org/web/20100125175854/http://code.google.com/p/uarch/ uArch]
+
+=== 2007 ===
+
+* [https://web.archive.org/web/20090726221110/http://archie.dotsrc.org/ Archie] <sup>*2005</sup>
+* [http://marchlinux.wikidot.com/ March Linux]
+* [https://distrowatch.com/table.php?distribution=underground Underground Desktop] <sup>*2005</sup>
+
+=== 2006 ===
+
+* [https://web.archive.org/web/20110728041813/http://arch-egis.berlios.de/news.php Aegis Project]
+* [https://web.archive.org/web/20100213030324/http://sourceforge.net/projects/freshmeat_lowarch/ Lowarch]
+* [https://web.archive.org/web/20070528084125/http://www.kotek.net/minimax/ Minimax]
+
+=== 2004 ===
+
+* [https://web.archive.org/web/20090327055005/http://www.datavibe.net/~essiene/ale/ Arch Linux Embedded Project]
+
+== See also ==
+
+* [[Wikipedia:Arch Linux#Derivatives]]
+* [https://distrowatch.com/search.php?&basedon=Arch&status=All#simple DistroWatch distributions based on Arch]
